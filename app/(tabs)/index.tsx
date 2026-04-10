@@ -292,7 +292,6 @@ const styles = StyleSheet.create({
     backgroundColor: '#ffffff',
     borderWidth: 2,
     borderColor: '#bde3ff',
-    width: '100%',
     maxWidth: 350,
     alignItems: 'center',
     shadowOffset: { width: 0, height: 2 },
